@@ -5,7 +5,7 @@
 **Autor:** Paco Aldarias  
 **Tipo:** Coctel  
 **Personas:** 4  
-**Duración:** 12 minutos  
+**Duración:** 10 minutos  
 **Jarra:** Victory (pica hielo)  
 **Accesorio:** cuchilla mezcladora
 
@@ -30,10 +30,6 @@
 
 1. Coloca la jarra principal en la Mambo, monta la cuchilla mezcladora y asegúrate de que está correctamente cerrada.
 2. Añade la leche, la avena, el clavo de olor, la ramita de canela, la pizca de sal y el azúcar o edulcorante opcional.
-3. Programa **12 minutos, 90 °C y velocidad 2**, sin dejar el vaso dosificador puesto si el modelo lo permite.
+3. Programa **10 minutos, 90 °C y velocidad 2**, con la tapa de la jarra Victory colocada.
 4. Cuando termine, retira el clavo de olor y la ramita de canela. Si la mezcla queda más espesa de lo deseado, añade un poco de leche caliente y remueve con velocidad 2 durante 1 minuto.
 5. Reparte la avena en 4 cuencos y sirve con fruta o frutos secos al gusto.
-
-## Nota
-
-Los tiempos y temperaturas pueden variar ligeramente según el modelo y la potencia de la Mambo. Para evitar que hierva por encima de la tapa, no llenes la jarra por encima de su capacidad máxima y observa el primer calentamiento.
