@@ -4,7 +4,7 @@
 **Fecha:** 23 de diciembre de 2026  
 **Autor:** Paco Aldarias  
 **Tipo:** Crema fría  
-**Personas:** 4  
+**Personas:** 3  
 **Duración:** 40 minutos (incluye enfriado)  
 **Jarra:** Victory (pica hielo)  
 **Accesorio:** cuchillas (picar, triturar y mezclar)  
@@ -17,13 +17,13 @@
 
 ## Ingredientes
 
-- 1 kg de tomates maduros
-- 200 g de pan del día anterior
-- 100 ml de aceite de oliva virgen extra
+- 750 g de tomates maduros
+- 150 g de pan del día anterior
+- 75 ml de aceite de oliva virgen extra
 - 1 diente de ajo pequeño
-- 10 g de sal
+- 8 g de sal
 - Agua fría al gusto
-- 2 huevos cocidos, para servir
+- 1-2 huevos cocidos, para servir
 - Jamón serrano al gusto, para servir
 
 ## Preparación

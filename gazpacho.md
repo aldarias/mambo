@@ -4,7 +4,7 @@
 **Fecha:** 23 de diciembre de 2026  
 **Autor:** Paco Aldarias  
 **Tipo:** Sopa fría  
-**Personas:** 4  
+**Personas:** 3  
 **Duración:** 10 minutos (no incluye enfriado)  
 **Jarra:** Victory (pica hielo)  
 **Accesorio:** cuchillas (picar, triturar y mezclar)  
@@ -17,15 +17,15 @@
 
 ## Ingredientes
 
-- 1 kg de tomates maduros
-- 1 pimiento verde pequeño
-- 1 pepino pequeño
-- 1 diente de ajo
-- 60 g de pan del día anterior (opcional)
-- 60 ml de aceite de oliva virgen extra
-- 25 ml de vinagre de vino
-- 800 ml de agua muy fría
-- 10 g de sal
+- 750 g de tomates maduros
+- ¾ de pimiento verde pequeño
+- ¾ de pepino pequeño
+- ¾ de diente de ajo
+- 45 g de pan del día anterior (opcional)
+- 45 ml de aceite de oliva virgen extra
+- 19 ml de vinagre de vino
+- 600 ml de agua muy fría
+- 7-8 g de sal
 - Hielo al gusto
 
 ## Preparación

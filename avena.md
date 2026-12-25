@@ -4,7 +4,7 @@
 **Fecha:** 23 de diciembre de 2026  
 **Autor:** Paco Aldarias  
 **Tipo:** Coctel  
-**Personas:** 4  
+**Personas:** 3  
 **Duración:** 10 minutos  
 **Jarra:** Unity   
 **Accesorio:** cuchilla mezcladora
@@ -12,12 +12,12 @@
 
 ## Ingredientes
 
-- 240 g de copos de avena
-- 1 litro de leche (entera o la que prefieras)
-- 1 clavo de olor entero
-- 1 ramita de canela
-- 40 g de azúcar, miel o el edulcorante que uses (opcional)
-- 1 pizca de sal
+- 180 g de copos de avena
+- 750 ml de leche (entera o la que prefieras)
+- ¾ de clavo de olor
+- ¾ de ramita de canela
+- 30 g de azúcar, miel o el edulcorante que uses (opcional)
+- ¾ de pizca de sal
 - Fruta o frutos secos para servir (opcional)
 
 ## Preparación
@@ -26,4 +26,4 @@
 2. Añade la leche, la avena, el clavo de olor, la ramita de canela, la pizca de sal y el azúcar o edulcorante opcional.
 3. Programa **10 minutos, 90 °C y velocidad 2**, con la tapa de la jarra colocada.
 4. Cuando termine, retira el clavo de olor y la ramita de canela. Si la mezcla queda más espesa de lo deseado, añade un poco de leche caliente y remueve con velocidad 2 durante 1 minuto.
-5. Reparte la avena en 4 cuencos y sirve con fruta o frutos secos al gusto.
+5. Reparte la avena en 3 cuencos y sirve con fruta o frutos secos al gusto.
